@@ -8,22 +8,8 @@
   },
   "source": "adaptive",
   "n_used": 5164,
-  "updated_at": "2026-12-12 11:16",
+  "updated_at": "2026-12-12 12:22",
   "history": [
-    {
-      "at": "2026-11-07 02:58",
-      "n": 4035,
-      "adopted": false,
-      "brier_candidate": 0.2626,
-      "brier_prior": 0.2619,
-      "weights": {
-        "k_ml": 0.15,
-        "tech": 0.1,
-        "news_company": 0.15,
-        "news_market": 0.08,
-        "news_politics": 0.05
-      }
-    },
     {
       "at": "2026-11-10 03:40",
       "n": 4085,
@@ -698,6 +684,20 @@
     },
     {
       "at": "2026-12-12 11:16",
+      "n": 5164,
+      "adopted": true,
+      "brier_candidate": 0.2626,
+      "brier_prior": 0.2685,
+      "weights": {
+        "k_ml": 0.0,
+        "tech": 0.0,
+        "news_company": 0.0,
+        "news_market": 0.4466,
+        "news_politics": 0.4
+      }
+    },
+    {
+      "at": "2026-12-12 12:22",
       "n": 5164,
       "adopted": true,
       "brier_candidate": 0.2626,
