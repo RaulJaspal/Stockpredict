@@ -7,23 +7,9 @@
     "news_politics": 0.05
   },
   "source": "prior (candidate rejected by shadow test)",
-  "n_used": 5746,
-  "updated_at": "2026-12-31 03:45",
+  "n_used": 5750,
+  "updated_at": "2027-01-01 01:58",
   "history": [
-    {
-      "at": "2026-11-27 03:41",
-      "n": 4676,
-      "adopted": true,
-      "brier_candidate": 0.2659,
-      "brier_prior": 0.2749,
-      "weights": {
-        "k_ml": 0.0,
-        "tech": 0.0,
-        "news_company": 0.0,
-        "news_market": 0.1184,
-        "news_politics": 0.4
-      }
-    },
     {
       "at": "2026-11-27 05:12",
       "n": 4676,
@@ -702,6 +688,20 @@
       "adopted": false,
       "brier_candidate": 0.2285,
       "brier_prior": 0.2257,
+      "weights": {
+        "k_ml": 0.15,
+        "tech": 0.1,
+        "news_company": 0.15,
+        "news_market": 0.08,
+        "news_politics": 0.05
+      }
+    },
+    {
+      "at": "2027-01-01 01:58",
+      "n": 5750,
+      "adopted": false,
+      "brier_candidate": 0.228,
+      "brier_prior": 0.2253,
       "weights": {
         "k_ml": 0.15,
         "tech": 0.1,
