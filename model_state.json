@@ -1,29 +1,15 @@
 {
   "weights": {
-    "k_ml": 0.15,
-    "tech": 0.1,
-    "news_company": 0.15,
-    "news_market": 0.08,
-    "news_politics": 0.05
+    "k_ml": 0.0174,
+    "tech": 0.0,
+    "news_company": 0.0,
+    "news_market": 0.5,
+    "news_politics": 0.4
   },
-  "source": "prior (candidate rejected by shadow test)",
-  "n_used": 5750,
-  "updated_at": "2027-01-01 01:58",
+  "source": "adaptive",
+  "n_used": 5795,
+  "updated_at": "2027-01-01 03:53",
   "history": [
-    {
-      "at": "2026-11-27 05:12",
-      "n": 4676,
-      "adopted": true,
-      "brier_candidate": 0.2659,
-      "brier_prior": 0.2749,
-      "weights": {
-        "k_ml": 0.0,
-        "tech": 0.0,
-        "news_company": 0.0,
-        "news_market": 0.1184,
-        "news_politics": 0.4
-      }
-    },
     {
       "at": "2026-11-28 03:23",
       "n": 4722,
@@ -708,6 +694,20 @@
         "news_company": 0.15,
         "news_market": 0.08,
         "news_politics": 0.05
+      }
+    },
+    {
+      "at": "2027-01-01 03:53",
+      "n": 5795,
+      "adopted": true,
+      "brier_candidate": 0.2342,
+      "brier_prior": 0.2349,
+      "weights": {
+        "k_ml": 0.0174,
+        "tech": 0.0,
+        "news_company": 0.0,
+        "news_market": 0.5,
+        "news_politics": 0.4
       }
     }
   ]
